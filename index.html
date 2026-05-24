@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi Desa Senden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo-box">
+                <img src="assets/gambar/logo-desa.png" alt="Logo Desa" class="logo"> 
+                <h2>Desa Senden</h2>
+            </div>
+            <nav>
+                <a href="#home">Beranda</a>
+                <a href="#profil">Profil</a>
+                <a href="#potensi">Potensi</a>
+                <a href="#kegiatan">Kegiatan</a>
+                <a href="#lokasi">Lokasi</a>
+                <a href="#unduh">Unduhan</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <img src="assets/gambar/banner.jpg" alt="banner">
+
+        <div class="hero-overlay">
+            <h1>Selamat Datang di Desa Senden</h1>
+            <p>Melayani Masyarakat berbasis digital</p>
+        </div>
+    </section>
+
+    <section id="profil" class="section">
+        <h2 class="title">Profil Desa</h2>
+        <div class="container-small">
+            
+            <button class="btn-toggle" onclick="toggleInfo('visi')">📜 Visi Desa Senden</button>
+            <div id="visi" class="content-hide">
+                <p>"NGUPOYO BARENG WARGO SUPOYO DESO BISO TUMOTO"</p>
+            </div>
+
+            <button class="btn-toggle" onclick="toggleInfo('misi')">🎯 Misi Desa Senden</button>
+            <div id="misi" class="content-hide scroll-box">
+                <p>
+                    1. Mewujudkan keamanan dan ketertiban di lingkungan desa Senden<br>
+                    2. Meningkatkan kesehatan, kebersihan desa serta mengusahakan Jaminan Kesehatan Masyarakat melalui program pemerintah<br>
+                    3. Mewujudkan dan meningkatkan serta meneruskan tata kelola pemerintah Desa yang baik<br>
+                    4. Meningkatkan pelayanan yang maksimal kepada masyarakat desa dan daya saing desa<br>
+                    5. Meningkatkan kesejahteraan masyarakat desa dengan mewujudkan Badan Usaha Milik Desa (BUMDes) dan program lain untuk membuka lapangan kerja bagi masyarakat desa, serta meningkatkan produksi rumahtangga kecil<br>
+                    6. Meningkatkan sarana dan prasarana dari segi fisik, ekonomi, pendidikan, kesehatan, olahraga dan kebudayaan di desa.<br>
+                    7. Meningkatkan kehidupan yang harmonis, toleran, saling menghormati dalam kehidupan berbudaya dan beragama di desa Senden<br>
+                    8. Mengedepankan kejujuran, keadilan, transparansi dalam kehidupan sehari-hari baik dalam pemerintahan maupun dengan masyarakat desa.<br>
+                    9. Mengoptimalkan kinerja Perangkat Desa secara maksimal sesuai tugas pokok dan fungsi Perangkat Desa demi tercapainya pelayanan yang baik bagi masyarakat<br>
+                    10. Melaksanakan koordinasi antar mitra kerja<br>
+                    11. Meningkatkan Sumber Daya Manusia dan memanfaatkan Sumber Daya Alam untuk mencapai kesejahteraan masyarakat<br>
+                    12. Meningkatkan kapasitas kelembagaan yang ada di desa Senden<br>
+                    13. Meningkatkan kualitas kesehatan masyarakat<br>
+                    14. Meningkatkan kesejahteraan masyarakat desa Senden dengan melibatkan secara langsung masyarakat desa Senden dalam berbagai bentuk kegiatan<br>
+                    15. Melaksanakan kegiatan pembangunan yang jujur, baik dan transparan dan dapat dipertanggungjawabkan.
+                </p>
+            </div>
+    </section>
+
+    <section id="potensi" class="section bg-light">
+        <h2 class="title">Potensi Desa</h2>
+        <div class="container-small">
+            
+            <button class="btn-toggle gold" onclick="toggleInfo('umkm')">🛍️ Potensi UMKM</button>
+            <div id="umkm" class="content-hide">
+                <p>Desa Senden memiliki industri rumah tangga kreatif mulai dari kerajinan tangan lokal hingga olahan makanan khas kemasyarakatan.</p>
+                <img src="assets/gambar/potensi-umkm.jpg" alt="Foto Potensi UMKM" class="img-fluid">
+            </div>
+
+            <button class="btn-toggle gold" onclick="toggleInfo('wisata')">🏞️ Potensi Alam</button>
+            <div id="wisata" class="content-hide">
+                <p>Keindahan alam dan hamparan sawah di Desa Senden berpotensi besar menjadi destinasi alam.</p>
+                <img src="assets/gambar/potensi-alam.jpg" alt="Foto Potensi alam" class="img-fluid">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="kegiatan" class="section">
+        <h2 class="title">Kegiatan Desa</h2>
+        <div class="container-small">
+            
+            <button class="btn-toggle blue" onclick="toggleInfo('keg-1')">📸 Kegiatan Kurban</button>
+            <div id="keg-1" class="content-hide">
+                <p>Pelaksanaan ibadah penyembelihan hewan kurban berjalan khidmat dan lancar dengan semangat gotong royong seluruh warga.</p>
+                <img src="assets/gambar/foto-kurban.jpg" alt="Foto Kegiatan Kurban" class="img-fluid">
+            </div>
+
+            <button class="btn-toggle blue" onclick="toggleInfo('keg-2')">🧹 Kerja Bakti Lingkungan</button>
+            <div id="keg-2" class="content-hide">
+                <p>Aksi gotong royong membersihkan lingkungan sekitar desa sekaligus memasang bendera hias untuk menyambut bulan Agustus.</p>
+                <img src="assets/gambar/foto-kerjabakti.jpg" alt="Foto Kerja Bakti" class="img-fluid">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="unduh" class="section bg-light">
+        </section>
+
+<!-- ================= LOKASI DESA ================= -->
+
+<section id="lokasi" class="section bg-light">
+
+    <h2 class="title">Lokasi & Denah Desa</h2>
+
+    <div class="lokasi-container">
+
+        <!-- GOOGLE MAPS -->
+        <div class="maps-box">
+
+            <h3>📍 Maps Desa Senden</h3>
+
+            <iframe 
+                src="https://www.google.com/maps/embed?pb="
+                width="100%" 
+                height="350" 
+                style="border:0;"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <!-- DENAH DESA -->
+        <div class="denah-box">
+
+            <h3>🗺️ Denah Desa</h3>
+
+            <img 
+                src="assets/gambar/denah-desa.png" 
+                alt="Denah Desa"
+                class="img-denah"
+            >
+
+            <p class="ket-denah">
+                Denah wilayah Desa Senden meliputi balai desa,
+                area pemukiman, jalan utama, masjid,
+                area persawahan dan fasilitas umum desa.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECTION UNDUH -->
+<section id="unduh" class="section bg-light">
+        <h2 class="title">Pusat Unduhan Dokumen</h2>
+        <div class="grid-download">
+            <a href="assets/gambar/flyer-event.jpg" download="Flyer_Event.jpg" type="application/octet-stream" class="btn-down">🖼️ Unduh Flyer Event (.JPG)</a>
+            <a href="assets/gambar/flyer-potensi.jpg" download="Flyer_Potensi.jpg" type="application/octet-stream" class="btn-down">🖼️ Unduh Flyer Potensi (.JPG)</a>
+            <a href="assets/surat/pengumuman.pdf" download="Surat_Pengumuman.pdf" type="application/octet-stream" class="btn-down">📄 Unduh Surat Pengumuman (.PDF)</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pemerintah Desa Senden | Tugas Proyek Akhir PPLG (12)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

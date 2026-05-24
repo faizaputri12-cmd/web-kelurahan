@@ -1,0 +1,274 @@
+/* ==========================================================================
+   1. LAYOUT DASAR & RESET STYLE 
+   ========================================================================== */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif; 
+}
+body { 
+    background: #fdfdfd; 
+    color: #222; 
+    scroll-behavior: smooth; 
+    line-height: 1.6; 
+}
+.section { 
+    padding: 80px 20px; 
+    text-align: center; 
+}
+.bg-light { 
+    background: #f1f5f9; 
+}
+.container-small { 
+    max-width: 750px; 
+    margin: 0 auto; 
+}
+.title { 
+    font-size: 2rem; 
+    margin-bottom: 40px; 
+    color: #1e3a8a; 
+    position: relative; 
+    padding-bottom: 10px; 
+}
+.title::after { 
+    content: ''; 
+    width: 60px; 
+    height: 4px; 
+    background: #fbbf24; 
+    position: absolute; 
+    bottom: 0; 
+    left: 50%; 
+    transform: translateX(-50%); 
+}
+
+/* ==========================================================================
+   2. NAVBAR & RUANG LOGO DESA 
+   ========================================================================== */
+header { 
+    background: #1e3a8a; 
+    color: white; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+}
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 12px 20px; 
+}
+.logo-box { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+.logo { 
+    width: 45px; 
+    height: 45px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 2px solid white; 
+}
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-weight: 600; 
+    font-size: 0.95rem; 
+    transition: 0.3s; 
+}
+nav a:hover { 
+    color: #fbbf24; 
+}
+
+/* ==========================================================================
+   3. HERO SECTION (HANYA PART INI YANG DIGANTI)
+   ========================================================================== */
+.hero { 
+    position: relative;       /* Keterangan: Agar tulisan bisa melayang di atas gambar */
+    width: 100%; 
+    height: 100vh;            /* Keterangan: Membuat tinggi banner penuh 1 layar monitor */
+    overflow: hidden;         /* Keterangan: Memotong kelebihan gambar agar rapi */
+}
+
+.hero img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;        /* Keterangan: Kunci gambar penuh tanpa gepeng */
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;       /* Keterangan: Menumpuk tulisan tepat di atas gambar */
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* Keterangan: Efek film gelap agar teks putih terbaca */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-overlay h1 { 
+    font-size: 3.5rem; font-weight: bold; margin-bottom: 12px; 
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6); 
+}
+
+.hero-overlay p {
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+/* =========================
+   SECTION LOKASI
+========================= */
+
+.lokasi-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    margin-top:30px;
+}
+
+.maps-box,
+.denah-box{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.maps-box h3,
+.denah-box h3{
+    margin-bottom:15px;
+    color:#006400;
+}
+
+.img-denah{
+    width:100%;
+    border-radius:10px;
+    border:3px solid #ddd;
+}
+
+.ket-denah{
+    margin-top:10px;
+    line-height:1.7;
+    color:#555;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .lokasi-container{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* ==========================================================================
+   4. ACCORDION STYLE (TOMBOL INTERAKTIF & HIDDEN CONTENT) 
+   ========================================================================== */
+.btn-toggle { 
+    width: 100%; 
+    background: #2563eb; 
+    color: white; 
+    border: none; 
+    padding: 15px; 
+    margin-top: 15px; 
+    font-size: 1.1rem; 
+    cursor: pointer; 
+    border-radius: 8px; 
+    text-align: left; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+.btn-toggle:hover { 
+    background: #1e3a8a; 
+    transform: scale(1.005); 
+}
+
+/* Variasi Warna Tombol Kategori */
+.btn-toggle.gold { background: #d97706; } 
+.btn-toggle.gold:hover { background: #b45309; }
+.btn-toggle.blue { background: #0369a1; } 
+.btn-toggle.blue:hover { background: #075985; }
+
+/* Keadaan Awal: Tertutup total secara default */
+.content-hide { 
+    max-height: 0; 
+    overflow: hidden; 
+    transition: max-height 0.4s ease-out, padding 0.3s ease; 
+    background: white; 
+    border-radius: 0 0 8px 8px; 
+    text-align: left;
+    padding: 0 20px; 
+    border: none;
+}
+
+/* Pemicu Kelas Terbuka via JavaScript */
+.content-hide.show { 
+    max-height: 1200px; 
+    padding: 20px; 
+    border: 1px solid #e2e8f0; 
+    border-top: none; 
+}
+
+/* Area Scroll Otomatis khusus Konten Panjang (Misi) */
+.scroll-box.show { 
+    max-height: 300px;    
+    overflow-y: auto;     
+}
+
+/* ==========================================================================
+   5. SISTEM MEDIA GAMBAR DI DALAM TOMBOL 
+   ========================================================================== */
+.img-fluid { 
+    width: 100%; 
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 8px; 
+    margin-top: 15px; 
+    border: 1px solid #e2e8f0; 
+    display: block;
+}
+
+/* ==========================================================================
+   6. PUSAT UNDUHAN BERKAS 
+   ========================================================================== */
+.grid-download { 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+}
+.btn-down { 
+    background: #059669; 
+    color: white; 
+    text-decoration: none; 
+    padding: 16px 30px; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+.btn-down:hover { 
+    background: #047857; 
+    transform: translateY(-3px); 
+}
+
+footer { 
+    background: #111827; 
+    color: #94a3b8; 
+    text-align: center; 
+    padding: 30px; 
+    font-size: 0.9rem; 
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 15px; }
+    .hero-text h1 { font-size: 2rem; }
+}
